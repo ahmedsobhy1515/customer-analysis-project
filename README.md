@@ -1,0 +1,1 @@
+Customer Analysis Project segments mall customers by annual income and spending score using K-Means clustering. Cluster selection is evaluated with the Elbow Method and silhouette score, then the results are visualized. Tools: pandas, scikit-learn, matplotlib, and seaborn. Code and visuals are available in the repository.
